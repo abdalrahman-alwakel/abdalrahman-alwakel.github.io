@@ -697,6 +697,18 @@
             animation: memorial-pulse 3s ease-in-out infinite;
         }
 
+        .memorial-emblem {
+            width: 200px; height: 200px; border-radius: 50%;
+            display: flex; align-items: center; justify-content: center;
+            padding: 24px;
+            border: 4px solid var(--gold);
+            background: radial-gradient(circle at 50% 38%, rgba(212,175,55,0.14), rgba(212,175,55,0.02) 72%);
+            box-shadow: 0 0 40px rgba(212,175,55,0.4), 0 0 80px rgba(212,175,55,0.2);
+            animation: memorial-pulse 3s ease-in-out infinite;
+        }
+
+        .memorial-emblem svg { width: 100%; height: 100%; display: block; }
+
         @keyframes memorial-pulse {
             0%, 100% { box-shadow: 0 0 40px rgba(212,175,55,0.4), 0 0 80px rgba(212,175,55,0.2); }
             50% { box-shadow: 0 0 60px rgba(212,175,55,0.6), 0 0 120px rgba(212,175,55,0.3); }
@@ -1597,7 +1609,14 @@
     <section class="memorial">
         <div class="memorial-image-container fade-in">
             <div class="memorial-ring"></div>
-            <img src="grandpa.jpg" alt="صورة الجد" class="memorial-image">
+            <div class="memorial-emblem" role="img" aria-label="زخرفة إسلامية">
+                <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" focusable="false">
+                    <path d="M50 13c-2.4 4.2-4.2 6.4-4.2 9.4 0 3.1 2 5.2 4.2 5.2s4.2-2.1 4.2-5.2c0-3-1.8-5.2-4.2-9.4z" fill="#D4AF37" opacity="0.9"/>
+                    <path d="M50 30.5c-14 0-22 10-22 24.5V89h44V55c0-14.5-8-24.5-22-24.5z" fill="none" stroke="#D4AF37" stroke-width="2.2"/>
+                    <path d="M50 44c-7 0-11 6-11 13v32h22V57c0-7-4-13-11-13z" fill="none" stroke="#F0D060" stroke-width="1.6" opacity="0.85"/>
+                    <path d="M22 89h56" stroke="#D4AF37" stroke-width="2.2" stroke-linecap="round"/>
+                </svg>
+            </div>
         </div>
         <p class="memorial-text fade-in">اللهم ارحمه وأسكنه فسيح جناتك وأعل درجاته واجمعنا به في الفردوس الأعلى</p>
         <p class="memorial-subtext fade-in">رحمة الله عليه — أرجو الدعاء لجدي</p>
